@@ -1,0 +1,254 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "يدات تحكم بلاي ستيشن 5 (DualSense)",
+      "group": "PS",
+      "category": "اكسسوارات PlayStation",
+      "price": "95,000 د.ع",
+      "duration": "",
+      "image": "https://images.unsplash.com/photo-1607853202273-797f1c22a38e?auto=format&fit=crop&w=600&q=80",
+      "desc": "أصلية جديدة ومستعملة نظيفة جداً مع ضمان فحص. تتوفر بعدة ألوان وإمكانية التطوير بأنالوك TMR.",
+      "icon": "fa-playstation"
+    },
+    {
+      "id": 2,
+      "title": "يدة تحكم GameSir G7",
+      "group": "XBOX",
+      "category": "اكسسوارات Xbox",
+      "price": "75,000 د.ع",
+      "duration": "",
+      "image": "",
+      "desc": "مرخصة رسمياً من Xbox مع أزرار خلفية ودقة عالية واستجابة سريعة للألعاب التنافسية.",
+      "icon": "fa-gamepad"
+    },
+    {
+      "id": 3,
+      "title": "أقراص ألعاب PS5 أصلية",
+      "group": "PS",
+      "category": "أقراص ألعاب",
+      "price": "ابتداءً من 35,000 د.ع",
+      "duration": "",
+      "image": "https://images.unsplash.com/photo-1606144042614-b2417e99c4e3?auto=format&fit=crop&w=600&q=80",
+      "desc": "أحدث الألعاب الجديدة والمستعملة النظيفة لأجهزة بلاي ستيشن 5 مع خدمة المراوس.",
+      "icon": "fa-compact-disc"
+    },
+    {
+      "id": 4,
+      "title": "أكواد ألعاب رقمية (Xbox & PC)",
+      "group": "SUBS",
+      "category": "أكواد رقمية",
+      "price": "تسليم فوري",
+      "duration": "",
+      "image": "",
+      "desc": "أكواد أصلية ومضمونة لتفعيل الألعاب مباشرة على حسابك الشخصي بأفضل الأسعار.",
+      "icon": "fa-key"
+    },
+    {
+      "id": 5,
+      "title": "Xbox Game Pass Ultimate",
+      "group": "SUBS",
+      "category": "اشتراكات وجيم باس",
+      "price": "15,000 د.ع",
+      "duration": "شهر واحد",
+      "image": "https://images.unsplash.com/photo-1621259182978-fbf93132d53d?auto=format&fit=crop&w=600&q=80",
+      "desc": "تجديد وتفعيل مباشر على حسابك الشخصي. مكتبة ضخمة من الألعاب مع اللعب أونلاين.",
+      "icon": "fa-xbox"
+    },
+    {
+      "id": 6,
+      "title": "Xbox Game Pass Ultimate",
+      "group": "SUBS",
+      "category": "اشتراكات وجيم باس",
+      "price": "50,000 د.ع",
+      "duration": "4 أشهر",
+      "image": "https://images.unsplash.com/photo-1621259182978-fbf93132d53d?auto=format&fit=crop&w=600&q=80",
+      "desc": "باقة التوفير! 4 أشهر متواصلة من مئات الألعاب على الإكس بوكس والبي سي مع ضمان كامل.",
+      "icon": "fa-xbox"
+    },
+    {
+      "id": 7,
+      "title": "كيبول HDMI 2.1 أصلي 4K/120Hz",
+      "group": "GENERAL",
+      "category": "كيبولات وشواحن",
+      "price": "12,000 د.ع",
+      "duration": "",
+      "image": "",
+      "desc": "يدعم دقة 4K و 120 فريم لأجهزة PS5 و Xbox Series X/S.",
+      "icon": "fa-plug"
+    },
+    {
+      "id": 8,
+      "title": "سماعة كيمينج محيطية مع مايك",
+      "group": "GENERAL",
+      "category": "سماعات وكيبوردات",
+      "price": "25,000 د.ع",
+      "duration": "",
+      "image": "",
+      "desc": "صوت نقي ومحيطي للألعاب التنافسية، تعمل على البلاي ستيشن والإكس بوكس والبي سي.",
+      "icon": "fa-headset"
+    }
+  ],
+  "games": [
+    {
+      "id": 1,
+      "title": "Marvel's Spider-Man 2",
+      "platform": "PS5",
+      "size": "98 GB",
+      "note": "نسخة كاملة / تنصيب مباشر",
+      "image": ""
+    },
+    {
+      "id": 2,
+      "title": "Battlefield 6",
+      "platform": "PS5",
+      "size": "110 GB",
+      "note": "استفسر عن التوفر والتنصيب",
+      "image": ""
+    },
+    {
+      "id": 3,
+      "title": "GTA 6 / GTA V Enhanced",
+      "platform": "PS5",
+      "size": "95 GB",
+      "note": "PS5 / نسخة محسّنة",
+      "image": ""
+    },
+    {
+      "id": 4,
+      "title": "Tekken 8",
+      "platform": "PS5",
+      "size": "82 GB",
+      "note": "تنصيب مباشر + تحديثات",
+      "image": ""
+    },
+    {
+      "id": 5,
+      "title": "eFootball 2026",
+      "platform": "PS4",
+      "size": "45 GB",
+      "note": "PKG / تفعيل GoldHEN",
+      "image": ""
+    },
+    {
+      "id": 6,
+      "title": "EA Sports FC 27",
+      "platform": "PS4",
+      "size": "54 GB",
+      "note": "PKG / أحدث الانتقالات",
+      "image": ""
+    },
+    {
+      "id": 7,
+      "title": "God of War Ragnarök",
+      "platform": "PS4",
+      "size": "95 GB",
+      "note": "PKG / تفعيل GoldHEN",
+      "image": ""
+    },
+    {
+      "id": 8,
+      "title": "Red Dead Redemption 2",
+      "platform": "PS4",
+      "size": "105 GB",
+      "note": "PKG / مترجمة بالكامل",
+      "image": ""
+    },
+    {
+      "id": 9,
+      "title": "The Last of Us",
+      "platform": "PS3",
+      "size": "28 GB",
+      "note": "PS3 HEN / تنصيب مباشر",
+      "image": ""
+    },
+    {
+      "id": 10,
+      "title": "GTA V (PS3)",
+      "platform": "PS3",
+      "size": "18 GB",
+      "note": "PS3 / جاهزة للعب",
+      "image": ""
+    },
+    {
+      "id": 11,
+      "title": "God of War III",
+      "platform": "PS3",
+      "size": "35 GB",
+      "note": "PS3 / نسخة كاملة",
+      "image": ""
+    },
+    {
+      "id": 12,
+      "title": "Minecraft (Xbox 360)",
+      "platform": "XBOX360",
+      "size": "1.5 GB",
+      "note": "RGH / تنصيب مباشر",
+      "image": ""
+    },
+    {
+      "id": 13,
+      "title": "Red Dead Redemption (360)",
+      "platform": "XBOX360",
+      "size": "7.5 GB",
+      "note": "Xbox 360 / RGH",
+      "image": ""
+    },
+    {
+      "id": 14,
+      "title": "PES / FIFA (Xbox 360)",
+      "platform": "XBOX360",
+      "size": "6.8 GB",
+      "note": "تحديثات الفرق متوفرة",
+      "image": ""
+    },
+    {
+      "id": 15,
+      "title": "The Legend of Zelda: Tears of the Kingdom",
+      "platform": "NINTENDO",
+      "size": "16.5 GB",
+      "note": "Nintendo Switch",
+      "image": ""
+    },
+    {
+      "id": 16,
+      "title": "Mario Kart 8 Deluxe",
+      "platform": "NINTENDO",
+      "size": "7.2 GB",
+      "note": "Switch / Wii U",
+      "image": ""
+    },
+    {
+      "id": 17,
+      "title": "Super Mario Bros. Wonder",
+      "platform": "NINTENDO",
+      "size": "4.5 GB",
+      "note": "Switch / جاهزة للعب",
+      "image": ""
+    },
+    {
+      "id": 18,
+      "title": "God of War: Ghost of Sparta",
+      "platform": "RETRO",
+      "size": "1.6 GB",
+      "note": "PSP / محاكي",
+      "image": ""
+    },
+    {
+      "id": 19,
+      "title": "GTA San Andreas (Classic)",
+      "platform": "RETRO",
+      "size": "4.2 GB",
+      "note": "PS2 / جاهزة للعب",
+      "image": ""
+    },
+    {
+      "id": 20,
+      "title": "Pepsiman & Crash Bandicoot",
+      "platform": "RETRO",
+      "size": "0.6 GB",
+      "note": "PS1 / كلاسيك ريترو",
+      "image": ""
+    }
+  ]
+}
