@@ -649,6 +649,9 @@
     </section>
 
     <button type="button" id="install-btn" onclick="installPWA()" class="block mx-auto my-4 px-6 py-3 rounded-2xl bg-xbox-neon text-black font-bold"><i class="fa-brands fa-android ml-2"></i>ثبّت التطبيق</button>
+<div id="social" class="flex flex-wrap justify-center gap-3 px-4 my-4">
+<a href="https://www.tiktok.com/@mohamedxbox3" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 px-6 py-3 rounded-2xl bg-black border border-cyan-400 text-white font-bold" style="box-shadow:3px 3px 0 #fe2c55"><i class="fa-brands fa-tiktok text-xl"></i><span>تابعنا على التيك توك</span></a>
+</div>
 <section id="goldhen" class="py-10 scroll-mt-20">
 <div class="max-w-7xl mx-auto px-4">
 <div class="rounded-3xl p-6 border-2 border-amber-400 bg-gradient-to-l from-amber-500/20 to-transparent" style="box-shadow:0 0 30px #fbbf2440">
@@ -2444,4 +2447,31 @@ initPWA = function () {
 window.addEventListener('appinstalled', () => document.getElementById('install-btn').hidden = true);
 </script>
 <style>#install-btn[hidden]{display:none}</style>
+<script>
+// عداد الزوار والتثبيتات (Abacus)
+const COUNTER = 'https://abacus.jasoncameron.dev';
+const SPACE = 'mohamedxbox-games-2026';
+async function showCount(action, key, id) {
+  const el = document.getElementById(id);
+  try {
+    const r = await fetch(`${COUNTER}/${action}/${SPACE}/${key}`, { cache: 'no-store' });
+    if (r.status === 404) { el.textContent = '0'; return true; }
+    if (!r.ok) throw 0;
+    el.textContent = (await r.json()).value;
+    return true;
+  } catch (e) { el.textContent = 'غير متوفر'; return false; }
+}
+trackSiteVisit = async function () {
+  const seen = sessionStorage.getItem('xo_visit');
+  if (await showCount(seen ? 'get' : 'hit', 'visits', 'admin-stat-visits')) sessionStorage.setItem('xo_visit', '1');
+  fetchInstallsCount();
+};
+fetchInstallsCount = () => showCount('get', 'installs', 'admin-stat-installs');
+let installCounted = false;
+trackAppInstall = function () {
+  if (installCounted) return;
+  installCounted = true;
+  showCount('hit', 'installs', 'admin-stat-installs');
+};
+</script>
 </body></html>
